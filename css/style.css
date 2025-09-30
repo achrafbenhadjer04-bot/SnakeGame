@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Opem Sans', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url('https://image.api.playstation.com/vulcan/ap/rnd/202508/2215/34d5a2ad7d3ad62954c63f340ea52d200d406d1eb2e7aa2c.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.wrapper {
+    width: 650px;
+    height: 650px;
+    background-color: #293447b9;
+    border-radius: 20px;
+    box-shadow: #b8c6dc 0px 0px 20px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    overflow: hidden;
+    flex-direction: column;
+}
+
+.title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.title h2 {
+    color: #61b66f;
+    font-weight: 600;
+    font-size: 2.2rem;
+}
+
+.play-board {
+    width: 550px;
+    height: 550px;
+    background-color: #212837e8;
+    border-radius: 5px;
+    opacity: 1;
+    box-shadow: #b8c6dc 0px 0px 5px;
+    display: grid;
+    grid-template: repeat(30, 1fr) / repeat(30, 1fr);
+}
+
+.game-details {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.game-details span {
+    color: #e6e3e3;
+    font-size: 1.6rem;
+    font-weight: 500;
+    margin: 5px 50px;
+}
+
+.play-board .food {
+    background-color: rgb(255, 0, 0);
+    opacity: 0.9;
+    border-radius: 50%;
+}
+
+.play-board .head {
+    background-color: #61b66f;
+    opacity: 0.9;
+    border-radius: 5px;
+}
